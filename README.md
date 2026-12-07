@@ -1,1 +1,3 @@
-# Abdulrahman_barri_wasil_SADIA
+Wasil is a digital assistant that handles inquiries from riders of Darb, a fictional transit authority, in Arabic and English. It checks trip status, explains fare and refund policies based on the policy documents, and files a complaint ticket in the training environment when the rider asks and the required information is available. If data is missing or the policy cannot be verified, it tells the rider what is needed before continuing or directs them to the appropriate support channel.
+
+The project is an educational prototype built over four days as part of the course "Building AI Agent Systems," based on the SDAIA Academy AE-203 labs. It uses synthetic trip, policy, and complaint data, and ends with a software service that can be run and tested locally.
