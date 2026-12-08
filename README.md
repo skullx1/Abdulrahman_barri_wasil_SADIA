@@ -5,11 +5,11 @@ Wasil is a digital assistant that handles inquiries from riders of Darb, a ficti
 The project is an educational prototype built over four days as part of the course "Building AI Agent Systems," based on the SDAIA Academy AE-203 labs. It uses synthetic trip, policy, and complaint data, and ends with a software service that can be run and tested locally. No API key is needed: it runs on a scripted simulator.
 
 ## Team
-<team name from project.json>
+Abdulrahman Barri TEAM
 
 ## Settings I chose
-- Step limit: <step_limit from project.json>
-- Abstention threshold: <abstain_threshold from project.json>
+- Step limit: 4
+- Abstention threshold: 6.0
 
 ## Results
 - Day 1: v1 passes both behaviour tests, v2 is rejected, 4 of 4 retry tests pass.
